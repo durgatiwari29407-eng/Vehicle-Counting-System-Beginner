@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# PyCharm settings
+.idea/
+
+# YOLO output files
+runs/
+
+# Video files
+*.mp4
+*.avi
+
+# Model files
+*.pt
+
+# Unnecessary Windows files
+desktop.ini
